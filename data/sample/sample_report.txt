@@ -1,0 +1,37 @@
+CHEST X-RAY REPORT
+
+Patient: Smith, John
+DOB: 01/15/1978
+Study Date: 08/21/2025
+Examination: PA and Lateral Chest X-ray
+
+CLINICAL HISTORY:
+45-year-old male presenting with acute onset chest pain and shortness of breath. 
+No known cardiac history. Non-smoker.
+
+TECHNIQUE:
+Posteroanterior and lateral radiographs of the chest were obtained in the upright position.
+
+FINDINGS:
+The heart size is within normal limits. The cardiac silhouette is not enlarged.
+The mediastinum appears normal in configuration.
+
+The lungs are clear bilaterally with no evidence of consolidation, pneumothorax, or pleural effusion.
+The costophrenic angles are sharp bilaterally.
+No focal pulmonary opacities are identified.
+
+The bony thorax demonstrates no acute abnormalities.
+The visualized soft tissues appear unremarkable.
+
+IMPRESSION:
+1. Normal chest X-ray.
+2. No acute cardiopulmonary abnormalities identified.
+
+RECOMMENDATIONS:
+Clinical correlation is recommended. If symptoms persist, consider CT pulmonary angiogram 
+to evaluate for pulmonary embolism or cardiac evaluation with ECG and cardiac enzymes.
+
+Dictated by: Dr. Sarah Johnson, MD
+Radiologist
+Date: 08/21/2025
+
